@@ -1,3 +1,7 @@
+# Important!
+
+Development has stopped for the foreseeable future and may not work in future versions of Atmosphere.
+
 # Switch Timer App
 
 A timer for the Nintendo Switch.
